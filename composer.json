@@ -1,0 +1,37 @@
+{
+    "name": "agency-resource-keeper/site-failure-alerts",
+    "description": "E-mails you when a Laravel application fails quietly: the scheduler stopped, the queue is not being worked, jobs or e-mails are failing, the home page is blank.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "monitoring", "scheduler", "queue", "failed jobs", "alerts", "cron"],
+    "homepage": "https://www.ark-manager.com/",
+    "authors": [
+        {
+            "name": "Agency Resource Keeper",
+            "email": "support@ark-manager.com",
+            "homepage": "https://www.ark-manager.com/"
+        }
+    ],
+    "support": {
+        "email": "support@ark-manager.com"
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/http": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AgencyResourceKeeper\\SiteFailureAlerts\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AgencyResourceKeeper\\SiteFailureAlerts\\SiteFailureAlertsServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
