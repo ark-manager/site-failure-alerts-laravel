@@ -72,3 +72,8 @@ PHP 8.1+, Laravel 10, 11, 12 or 13.
 ## License
 
 MIT.
+
+## Read more
+
+- [Laravel queue stopped processing: the jobs are waiting, nobody is working them](https://www.ark-manager.com/laravel-queue-stopped-processing/)
+- [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
