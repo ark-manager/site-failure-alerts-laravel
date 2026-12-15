@@ -75,5 +75,6 @@ MIT.
 
 ## Read more
 
+- [Why we built it: thirty years of deciding what to fix first](https://www.ark-manager.com/why-we-built-it/)
 - [Laravel queue stopped processing: the jobs are waiting, nobody is working them](https://www.ark-manager.com/laravel-queue-stopped-processing/)
 - [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
